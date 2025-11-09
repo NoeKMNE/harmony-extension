@@ -1,37 +1,37 @@
-# 🌸 Harmonie - Extension de Navigateur Bienveillante
+# Harmonie - Extension de Navigateur
 
 **Harmonie** est une extension de navigateur conçue pour t'aider à reprendre le contrôle de ton temps en ligne de manière bienveillante et respectueuse.
 
 ## ✨ Fonctionnalités
 
-### 🛡️ Protection intelligente
+### Protection intelligente
 - Blocage automatique des sites problématiques
 - Liste personnalisable de sites à bloquer
 - Redirection vers des alternatives positives
 
-### 📊 Suivi motivant
+### Suivi motivant
 - Tableau de bord avec statistiques de progression
 - Compteur de jours sans visite (streak)
 - Estimation du temps et de l'argent économisés
 - Graphiques de progression sur 7 jours
 
-### 🎨 Interface personnalisable
+### Interface personnalisable
 - Choix de thèmes de couleurs
 - Images de fond apaisantes
 - Citations motivantes quotidiennes
 - Design épuré et moderne
 
-### 💪 Outils de bien-être
+### Outils de bien-être
 - Exercice de respiration guidée intégré
 - Suggestions d'activités alternatives enrichissantes
 - Messages d'encouragement personnalisés
 
-### 👥 Système de soutien
+### Système de soutien
 - Personne de confiance notifiée en cas de demande de désinstallation
 - Délai de réflexion de 48h pour la désinstallation
 - Dialogue empathique avant toute action importante
 
-## 📦 Installation
+## Installation
 
 ### Prérequis
 - Navigateur Chrome, Edge, Brave ou tout navigateur basé sur Chromium
@@ -86,7 +86,7 @@
    - Clique sur **Ce Firefox** → **Charger un module complémentaire temporaire**
    - Sélectionne le fichier `manifest.json`
 
-## 🎯 Utilisation
+## Utilisation
 
 ### Premier lancement
 1. Clique sur l'icône Harmonie dans ta barre d'outils
@@ -110,7 +110,7 @@
 - **Alternatives** : Découvre des centaines d'activités enrichissantes
 - **Statistiques** : Suis ton évolution jour après jour
 
-## 🔒 Sécurité et confidentialité
+## Sécurité et confidentialité
 
 ### Données collectées
 - **Aucune donnée n'est envoyée à des serveurs externes**
@@ -130,7 +130,7 @@
 - `alarms` : Pour le délai de désinstallation
 - `notifications` : Pour les messages motivants
 
-## ⚠️ Désinstallation éthique
+## Désinstallation éthique
 
 Harmonie respecte ton autonomie tout en t'encourageant à réfléchir :
 
@@ -140,9 +140,11 @@ Harmonie respecte ton autonomie tout en t'encourageant à réfléchir :
 4. **Annulation possible** : Tu peux annuler à tout moment pendant le délai
 5. **Dialogue bienveillant** : Des questions pour comprendre tes raisons
 
-## 🛠️ Développement futur
+## Développement futur
 
 ### Fonctionnalités prévues
+- [ ] Etre rediriger vers des vidéos YouTube comiques peur-être
+- [ ] Ecouter de la musique ou paindre
 - [ ] Synchronisation entre appareils
 - [ ] Application mobile compagnon
 - [ ] Groupes de soutien communautaires
@@ -154,23 +156,5 @@ Harmonie respecte ton autonomie tout en t'encourageant à réfléchir :
 - L'extension est open-source (à définir la licence)
 - Les contributions sont bienvenues
 - Respecte les principes éthiques du projet
-
-## 📝 Licence
-
-À définir (suggestion : MIT ou GPL-3.0)
-
-## 💚 Support
-
-Pour toute question ou suggestion :
-- Crée une issue sur GitHub (à créer)
-- Email : support@harmonie-app.com (à créer)
-
-## 🙏 Remerciements
-
-Merci d'utiliser Harmonie. Tu fais un choix courageux en prenant soin de toi.
-
-**Rappelle-toi** : Chaque jour est une nouvelle opportunité. Tu es plus fort que tu ne le penses. 💪
-
----
 
 *Fait avec 💚 pour ton bien-être*
