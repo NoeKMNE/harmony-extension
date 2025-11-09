@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harmonie - Un instant...</title>
+  <link rel="stylesheet" href="blocked.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Fond avec image apaisante -->
+    <div class="background-overlay"></div>
+
+    <!-- Contenu principal -->
+    <div class="content">
+      <!-- Icône et titre -->
+      <div class="header">
+        <div class="icon">🌸</div>
+        <h1>Un instant...</h1>
+        <p class="subtitle">Tu as été redirigé par Harmonie</p>
+      </div>
+
+      <!-- Message principal -->
+      <div class="main-message">
+        <h2>Tu mérites mieux que ça 💪</h2>
+        <p>C'est normal d'avoir des moments difficiles. Mais rappelle-toi pourquoi tu as installé cette extension.</p>
+      </div>
+
+      <!-- Statistiques motivantes -->
+      <div class="stats-mini">
+        <div class="stat-mini">
+          <span class="stat-mini-value" id="blockedCount">0</span>
+          <span class="stat-mini-label">tentatives évitées</span>
+        </div>
+        <div class="stat-mini">
+          <span class="stat-mini-value" id="streakCount">0</span>
+          <span class="stat-mini-label">jours de streak</span>
+        </div>
+      </div>
+
+      <!-- Alternatives suggérées -->
+      <div class="alternatives">
+        <h3>✨ Que dirais-tu de faire ça à la place ?</h3>
+        <div class="alternative-cards">
+          <div class="alt-card" data-url="https://www.youtube.com/results?search_query=documentaire+science">
+            <div class="alt-icon">🎬</div>
+            <div class="alt-title">Regarder un documentaire</div>
+            <div class="alt-desc">Apprends quelque chose de nouveau</div>
+          </div>
+          
+          <div class="alt-card" data-url="https://www.coursera.org">
+            <div class="alt-icon">📚</div>
+            <div class="alt-title">Suivre un cours en ligne</div>
+            <div class="alt-desc">Développe tes compétences</div>
+          </div>
+          
+          <div class="alt-card" data-url="https://www.reddit.com/r/GetMotivated">
+            <div class="alt-icon">💡</div>
+            <div class="alt-title">Lire des histoires inspirantes</div>
+            <div class="alt-desc">Trouve de la motivation</div>
+          </div>
+          
+          <div class="alt-card" data-url="https://lichess.org">
+            <div class="alt-icon">♟️</div>
+            <div class="alt-title">Jouer aux échecs</div>
+            <div class="alt-desc">Entraîne ton esprit</div>
+          </div>
+          
+          <div class="alt-card" data-url="https://www.duolingo.com">
+            <div class="alt-icon">🌍</div>
+            <div class="alt-title">Apprendre une langue</div>
+            <div class="alt-desc">Élargis tes horizons</div>
+          </div>
+          
+          <div class="alt-card" data-url="https://www.youtube.com/results?search_query=méditation+guidée">
+            <div class="alt-icon">🧘</div>
+            <div class="alt-title">Méditer</div>
+            <div class="alt-desc">Apaise ton esprit</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Action principale -->
+      <div class="main-actions">
+        <button class="btn btn-primary" id="breatheBtn">
+          🫁 Prendre 3 respirations
+        </button>
+        <button class="btn btn-secondary" id="closeTabBtn">
+          ✅ Fermer cet onglet
+        </button>
+      </div>
+
+      <!-- Message d'encouragement -->
+      <div class="encouragement">
+        <p id="encouragementText">💚 Bravo d'avoir fait le choix de te protéger. Tu es sur le bon chemin !</p>
+      </div>
+
+      <!-- Lien vers le tableau de bord -->
+      <div class="footer">
+        <a href="#" id="dashboardLink">📊 Voir mes progrès</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="blocked.js"></script>
+</body>
+</html>

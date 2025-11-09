@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harmonie - Tableau de bord</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <!-- En-tête -->
+    <header class="header">
+      <h1 class="logo">🌸 Harmonie</h1>
+      <button class="settings-btn" id="settingsBtn" title="Paramètres">⚙️</button>
+    </header>
+
+    <!-- Citation du jour -->
+    <div class="quote-card" id="quoteCard">
+      <p class="quote-text" id="quoteText"></p>
+    </div>
+
+    <!-- Statistiques principales -->
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-icon">🎯</div>
+        <div class="stat-value" id="streakDays">0</div>
+        <div class="stat-label">Jours de streak</div>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-icon">🛡️</div>
+        <div class="stat-value" id="blockedAttempts">0</div>
+        <div class="stat-label">Tentatives évitées</div>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-icon">⏰</div>
+        <div class="stat-value" id="timesSaved">0h</div>
+        <div class="stat-label">Temps récupéré</div>
+      </div>
+
+      <div class="stat-card">
+        <div class="stat-icon">💰</div>
+        <div class="stat-value" id="moneySaved">0€</div>
+        <div class="stat-label">Argent économisé</div>
+      </div>
+    </div>
+
+    <!-- Graphique de progression -->
+    <div class="chart-card">
+      <h3>📊 Progression des 7 derniers jours</h3>
+      <div class="chart" id="weekChart"></div>
+    </div>
+
+    <!-- Messages motivants -->
+    <div class="motivation-card" id="motivationCard">
+      <p class="motivation-text" id="motivationText"></p>
+    </div>
+
+    <!-- Actions rapides -->
+    <div class="actions">
+      <button class="btn btn-primary" id="breatheBtn">
+        🧘 Prendre une pause
+      </button>
+      <button class="btn btn-secondary" id="alternativesBtn">
+        🌟 Découvrir des alternatives
+      </button>
+    </div>
+
+    <!-- Pied de page -->
+    <footer class="footer">
+      <p>Tu es sur la bonne voie ! 💪</p>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

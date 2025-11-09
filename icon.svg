@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- Fond dégradé -->
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffecd2;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#fcb69f;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Cercle de fond -->
+  <circle cx="64" cy="64" r="60" fill="url(#grad1)"/>
+  
+  <!-- Fleur de lotus stylisée -->
+  <!-- Pétale central -->
+  <ellipse cx="64" cy="74" rx="12" ry="20" fill="white" opacity="0.9"/>
+  
+  <!-- Pétales latéraux -->
+  <ellipse cx="50" cy="68" rx="12" ry="20" fill="white" opacity="0.85" transform="rotate(-30 50 68)"/>
+  <ellipse cx="78" cy="68" rx="12" ry="20" fill="white" opacity="0.85" transform="rotate(30 78 68)"/>
+  
+  <!-- Pétales extérieurs -->
+  <ellipse cx="40" cy="64" rx="10" ry="18" fill="url(#grad2)" opacity="0.8" transform="rotate(-50 40 64)"/>
+  <ellipse cx="88" cy="64" rx="10" ry="18" fill="url(#grad2)" opacity="0.8" transform="rotate(50 88 64)"/>
+  
+  <!-- Pétales arrière -->
+  <ellipse cx="52" cy="80" rx="10" ry="16" fill="url(#grad2)" opacity="0.7" transform="rotate(-20 52 80)"/>
+  <ellipse cx="76" cy="80" rx="10" ry="16" fill="url(#grad2)" opacity="0.7" transform="rotate(20 76 80)"/>
+  
+  <!-- Centre de la fleur -->
+  <circle cx="64" cy="64" r="8" fill="#ffd54f"/>
+  <circle cx="64" cy="64" r="6" fill="#ffb74d"/>
+  
+  <!-- Détails du centre -->
+  <circle cx="62" cy="62" r="2" fill="#fff" opacity="0.6"/>
+  <circle cx="66" cy="66" r="1.5" fill="#fff" opacity="0.4"/>
+  
+  <!-- Ombre douce -->
+  <ellipse cx="64" cy="120" rx="40" ry="4" fill="#000" opacity="0.1"/>
+</svg>

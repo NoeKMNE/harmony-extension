@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harmonie - Paramètres</title>
+  <link rel="stylesheet" href="settings.css">
+</head>
+<body>
+  <div class="container">
+    <!-- En-tête -->
+    <header class="header">
+      <h1>⚙️ Paramètres</h1>
+      <p class="subtitle">Personnalise ton expérience Harmonie</p>
+    </header>
+
+    <div class="content-grid">
+      <!-- Section: Apparence -->
+      <section class="settings-section">
+        <h2>🎨 Apparence</h2>
+        
+        <div class="setting-item">
+          <label for="themeSelect">Thème de couleur</label>
+          <select id="themeSelect" class="select-input">
+            <option value="blue">Bleu apaisant (par défaut)</option>
+            <option value="green">Vert nature</option>
+            <option value="purple">Violet zen</option>
+            <option value="orange">Orange énergique</option>
+          </select>
+        </div>
+
+        <div class="setting-item">
+          <label>Image de fond</label>
+          <div class="image-grid">
+            <div class="image-option" data-image="nature1">
+              <div class="image-preview nature1">🏔️</div>
+              <span>Montagne</span>
+            </div>
+            <div class="image-option" data-image="nature2">
+              <div class="image-preview nature2">🌊</div>
+              <span>Océan</span>
+            </div>
+            <div class="image-option" data-image="nature3">
+              <div class="image-preview nature3">🌲</div>
+              <span>Forêt</span>
+            </div>
+            <div class="image-option" data-image="space">
+              <div class="image-preview space">🌌</div>
+              <span>Espace</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section: Sites bloqués -->
+      <section class="settings-section">
+        <h2>🛡️ Sites bloqués</h2>
+        
+        <div class="blocked-sites-list" id="blockedSitesList">
+          <!-- Liste dynamique -->
+        </div>
+
+        <div class="add-site-form">
+          <input 
+            type="text" 
+            id="newSiteInput" 
+            class="text-input" 
+            placeholder="Ajouter un nouveau site (ex: example.com)"
+          >
+          <button id="addSiteBtn" class="btn btn-primary">+ Ajouter</button>
+        </div>
+      </section>
+
+      <!-- Section: Personne de confiance -->
+      <section class="settings-section">
+        <h2>👥 Personne de confiance</h2>
+        <p class="section-desc">Cette personne recevra une notification si tu demandes à désinstaller l'extension.</p>
+        
+        <div class="setting-item">
+          <label for="trustedContactInput">Email de la personne de confiance</label>
+          <input 
+            type="email" 
+            id="trustedContactInput" 
+            class="text-input" 
+            placeholder="exemple@email.com"
+          >
+        </div>
+      </section>
+
+      <!-- Section: Paramètres financiers -->
+      <section class="settings-section">
+        <h2>💰 Suivi financier</h2>
+        <p class="section-desc">Aide-nous à estimer l'argent que tu économises.</p>
+        
+        <div class="setting-item">
+          <label for="avgSpendingInput">Dépense moyenne mensuelle (€)</label>
+          <input 
+            type="number" 
+            id="avgSpendingInput" 
+            class="text-input" 
+            placeholder="50"
+            min="0"
+          >
+        </div>
+      </section>
+
+      <!-- Section: Notifications -->
+      <section class="settings-section">
+        <h2>🔔 Notifications</h2>
+        
+        <div class="setting-item">
+          <label class="checkbox-label">
+            <input type="checkbox" id="notificationsCheck" checked>
+            <span>Activer les notifications motivantes</span>
+          </label>
+        </div>
+
+        <div class="setting-item">
+          <label class="checkbox-label">
+            <input type="checkbox" id="quotesCheck" checked>
+            <span>Afficher des citations quotidiennes</span>
+          </label>
+        </div>
+      </section>
+
+      <!-- Section: Désinstallation -->
+      <section class="settings-section danger-section">
+        <h2>⚠️ Zone dangereuse</h2>
+        <p class="section-desc">La désinstallation nécessite un délai de réflexion de 48 heures.</p>
+        
+        <div id="uninstallStatus"></div>
+        
+        <button id="requestUninstallBtn" class="btn btn-danger">
+          🗑️ Demander la désinstallation
+        </button>
+      </section>
+    </div>
+
+    <!-- Boutons de sauvegarde -->
+    <div class="action-bar">
+      <button id="saveBtn" class="btn btn-success">💾 Sauvegarder les modifications</button>
+      <button id="cancelBtn" class="btn btn-secondary">Annuler</button>
+    </div>
+
+    <!-- Message de confirmation -->
+    <div id="saveMessage" class="save-message" style="display: none;">
+      ✅ Paramètres sauvegardés avec succès !
+    </div>
+  </div>
+
+  <script src="settings.js"></script>
+</body>
+</html>

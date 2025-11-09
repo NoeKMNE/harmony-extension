@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harmonie - Découvre de nouvelles activités</title>
+  <link rel="stylesheet" href="alternatives.css">
+</head>
+<body>
+  <div class="container">
+    <!-- En-tête -->
+    <header class="header">
+      <h1>🌟 Découvre de nouvelles activités</h1>
+      <p class="subtitle">Transforme ton temps libre en moments enrichissants</p>
+    </header>
+
+    <!-- Catégories -->
+    <div class="categories">
+      <button class="category-btn active" data-category="all">Tout</button>
+      <button class="category-btn" data-category="learning">📚 Apprendre</button>
+      <button class="category-btn" data-category="health">💪 Santé</button>
+      <button class="category-btn" data-category="creative">🎨 Créativité</button>
+      <button class="category-btn" data-category="social">👥 Social</button>
+      <button class="category-btn" data-category="entertainment">🎮 Divertissement</button>
+    </div>
+
+    <!-- Grille d'alternatives -->
+    <div class="alternatives-grid" id="alternativesGrid">
+      <!-- Apprentissage -->
+      <div class="alt-card" data-category="learning">
+        <div class="alt-header">
+          <span class="alt-icon">🎓</span>
+          <span class="alt-badge">Gratuit</span>
+        </div>
+        <h3>Coursera</h3>
+        <p>Des milliers de cours universitaires gratuits dans tous les domaines</p>
+        <a href="https://www.coursera.org" class="alt-btn" target="_blank">Découvrir →</a>
+      </div>
+
+      <div class="alt-card" data-category="learning">
+        <div class="alt-header">
+          <span class="alt-icon">🌍</span>
+          <span class="alt-badge">Gratuit</span>
+        </div>
+        <h3>Duolingo</h3>
+        <p>Apprends une nouvelle langue de manière ludique et efficace</p>
+        <a href="https://www.duolingo.com" class="alt-btn" target="_blank">Commencer →</a>
+      </div>
+
+      <div class="alt-card" data-category="learning">
+        <div class="alt-header">
+          <span class="alt-icon">💻</span>
+          <span class="alt-badge">Gratuit</span>
+        </div>
+        <h3>freeCodeCamp</h3>
+        <p>Apprends à coder gratuitement avec des projets concrets</p>
+        <a href="https://www.freecodecamp.org" class="alt-btn" target="_blank">Coder →</a>
+      </div>
+
+      <div class="alt-card" data-category="learning">
+        <div class="alt-header">
+          <span class="alt-icon">📖</span>
+          <span class="alt-badge">Gratuit</span>
+        </div>
+        <h3>Khan Academy</h3>
+        <p>Mathématiques, sciences, histoire... tout gratuitement !</p>
+        <a href="https://www.khanacademy.org" class="alt-btn" target="_blank">Apprendre →</a>
+      </div>
+
+      <!-- Santé & Bien-être -->
+      <div class="alt-card" data-category="health">
+        <div class="alt-header">
+          <span class="alt-icon">🧘</span>
+          <span class="alt-badge">Gratuit</span>
+        </div>
+        <h3>Méditation guidée</h3>
+        <p>Séances de méditation gratuites sur YouTube pour apaiser l'esprit</p>
+        <a href="https://www.youtube.com/results?search_query=m%C3%A9ditation+guid%C3%A9e" class="alt-btn" target="_blank">Méditer →</a>
+      </div>
+
+      <div class="alt-card" data-category="health">
+        <div class="alt-header">
+          <span class="alt-icon">🏃</span>
+          <span class="alt-badge">Gratuit</span>
+        </div>
+        <h3>Nike Training Club</h3>
+        <p>Entraînements guidés à domicile, sans équipement</p>
+        <a href="https://www.nike.com/ntc-app" class="alt-btn" target="_blank">S'entraîner →</a>
+      </div>
+
+      <div class="alt-card" data-category="health">
+        <div class="alt-header">
+          <span class="alt-icon">🍎</span>
+          <span class="alt-badge">Gratuit</span>
+        </div>
+        <h3>MyFitnessPal</h3>
+        <p>Suivi nutritionnel et objectifs de santé personnalisés</p>
+        <a href="https://www.myfitnesspal.com" class="alt-btn" target="_blank">Commencer →</a>
+      </div>
+
+      <!-- Créativité -->
+      <div class="alt-card" data-category="creative">
+        <div class="alt-header">
+          <span class="alt-icon">🎨</span>
+          <span class="alt-badge">Gratuit</span>
+        </div>
+        <h3>Canva</h3>
+        <p>Crée des designs professionnels facilement</p>
+        <a href="https://www.canva.com" class="alt-btn" target="_blank">Créer →</a>
+      </div>
+
+      <div class="alt-card" data-category="creative">
+        <div class="alt-header">
+          <span class="alt-icon">📸</span>
+          <span class="alt-badge">Gratuit</span>
+        </div>
+        <h3>Unsplash</h3>
+        <p>Photos haute résolution gratuites pour tes projets créatifs</p>
+        <a href="https://unsplash.com" class="alt-btn" target="_blank">Explorer →</a>
+      </div>
+
+      <div class="alt-card" data-category="creative">
+        <div class="alt-header">
+          <span class="alt-icon">✍️</span>
+          <span class="alt-badge">Gratuit</span>
+        </div>
+        <h3>Medium</h3>
+        <p>Lis et écris des articles sur tous les sujets</p>
+        <a href="https://medium.com" class="alt-btn" target="_blank">Lire →</a>
+      </div>
+
+      <!-- Social -->
+      <div class="alt-card" data-category="social">
+        <div class="alt-header">
+          <span class="alt-icon">💬</span>
+          <span class="alt-badge">Gratuit</span>
+        </div>
+        <h3>Reddit - GetMotivated</h3>
+        <p>Communauté de motivation et histoires inspirantes</p>
+        <a href="https://www.reddit.com/r/GetMotivated" class="alt-btn" target="_blank">Rejoindre →</a>
+      </div>
+
+      <div class="alt-card" data-category="social">
+        <div class="alt-header">
+          <span class="alt-icon">🤝</span>
+          <span class="alt-badge">Gratuit</span>
+        </div>
+        <h3>Meetup</h3>
+        <p>Trouve des événements et rencontre des gens près de chez toi</p>
+        <a href="https://www.meetup.com" class="alt-btn" target="_blank">Explorer →</a>
+      </div>
+
+      <div class="alt-card" data-category="social">
+        <div class="alt-header">
+          <span class="alt-icon">🎤</span>
+          <span class="alt-badge">Gratuit</span>
+        </div>
+        <h3>TED Talks</h3>
+        <p>Conférences inspirantes sur tous les sujets imaginables</p>
+        <a href="https://www.ted.com" class="alt-btn" target="_blank">Regarder →</a>
+      </div>
+
+      <!-- Divertissement -->
+      <div class="alt-card" data-category="entertainment">
+        <div class="alt-header">
+          <span class="alt-icon">♟️</span>
+          <span class="alt-badge">Gratuit</span>
+        </div>
+        <h3>Lichess</h3>
+        <p>Joue aux échecs en ligne, améliore ton jeu</p>
+        <a href="https://lichess.org" class="alt-btn" target="_blank">Jouer →</a>
+      </div>
+
+      <div class="alt-card" data-category="entertainment">
+        <div class="alt-header">
+          <span class="alt-icon">🎬</span>
+          <span class="alt-badge">Gratuit</span>
+        </div>
+        <h3>Documentaires YouTube</h3>
+        <p>Des milliers de documentaires passionnants et éducatifs</p>
+        <a href="https://www.youtube.com/results?search_query=documentaire" class="alt-btn" target="_blank">Découvrir →</a>
+      </div>
+
+      <div class="alt-card" data-category="entertainment">
+        <div class="alt-header">
+          <span class="alt-icon">📚</span>
+          <span class="alt-badge">Gratuit</span>
+        </div>
+        <h3>Project Gutenberg</h3>
+        <p>Plus de 70 000 livres gratuits à télécharger</p>
+        <a href="https://www.gutenberg.org" class="alt-btn" target="_blank">Lire →</a>
+      </div>
+
+      <div class="alt-card" data-category="entertainment">
+        <div class="alt-header">
+          <span class="alt-icon">🎮</span>
+          <span class="alt-badge">Gratuit</span>
+        </div>
+        <h3>GeoGuessr</h3>
+        <p>Devinez où vous êtes dans le monde avec Google Street View</p>
+        <a href="https://www.geoguessr.com" class="alt-btn" target="_blank">Jouer →</a>
+      </div>
+
+      <div class="alt-card" data-category="learning">
+        <div class="alt-header">
+          <span class="alt-icon">🎵</span>
+          <span class="alt-badge">Gratuit</span>
+        </div>
+        <h3>Yousician</h3>
+        <p>Apprends à jouer de la guitare, du piano ou d'autres instruments</p>
+        <a href="https://yousician.com" class="alt-btn" target="_blank">Commencer →</a>
+      </div>
+
+      <div class="alt-card" data-category="creative">
+        <div class="alt-header">
+          <span class="alt-icon">🎥</span>
+          <span class="alt-badge">Gratuit</span>
+        </div>
+        <h3>DaVinci Resolve</h3>
+        <p>Montage vidéo professionnel gratuit</p>
+        <a href="https://www.blackmagicdesign.com/products/davinciresolve" class="alt-btn" target="_blank">Télécharger →</a>
+      </div>
+
+      <div class="alt-card" data-category="health">
+        <div class="alt-header">
+          <span class="alt-icon">😴</span>
+          <span class="alt-badge">Gratuit</span>
+        </div>
+        <h3>Sleep Stories</h3>
+        <p>Histoires relaxantes pour mieux dormir</p>
+        <a href="https://www.youtube.com/results?search_query=sleep+stories" class="alt-btn" target="_blank">Écouter →</a>
+      </div>
+
+      <div class="alt-card" data-category="learning">
+        <div class="alt-header">
+          <span class="alt-icon">🔬</span>
+          <span class="alt-badge">Gratuit</span>
+        </div>
+        <h3>Brilliant</h3>
+        <p>Mathématiques et sciences par la pratique interactive</p>
+        <a href="https://brilliant.org" class="alt-btn" target="_blank">Explorer →</a>
+      </div>
+    </div>
+
+    <!-- Call to action -->
+    <div class="cta-section">
+      <h2>💪 Prends le contrôle de ton temps</h2>
+      <p>Chaque minute que tu investis dans ces activités est un pas vers une meilleure version de toi-même.</p>
+      <button id="backBtn" class="btn-primary">← Retour au tableau de bord</button>
+    </div>
+  </div>
+
+  <script src="alternatives.js"></script>
+</body>
+</html>
